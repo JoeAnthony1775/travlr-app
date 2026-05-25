@@ -1,6 +1,28 @@
-{{> header }}
+<div id="contents">
+    <div class="box">
+        <div>
+            <div class="body">
+                <h1>Travel</h1>
 
-<h1>Travel Page</h1>
-<p>This page is rendering through Handlebars.</p>
+                <ul id="sites">
+                    {{#each trips}}
+                    <li>
+                        <a href="/travel">
+                            <img src="/images/{{this.image}}" alt="{{this.name}}">
+                        </a>
+                        <h2>{{this.name}}</h2>
+                        <p>{{this.description}}</p>
+                        <p>
+                            {{this.length}} |
+                            {{this.start}} |
+                            {{this.resort}} |
+                            {{this.perPerson}}
+                        </p>
+                    </li>
+                    {{/each}}
+                </ul>
 
-{{> footer }}
+            </div>
+        </div>
+    </div>
+</div>
