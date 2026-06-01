@@ -5,6 +5,9 @@ var cookieParser = require('cookie-parser');
 var logger = require('morgan');
 var hbs = require('hbs');
 
+require('./app_server/models/db');
+require('./app_server/models/travlr');
+
 var indexRouter = require('./app_server/routes/index');
 
 var app = express();
