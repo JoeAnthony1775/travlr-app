@@ -1,5 +1,6 @@
 [
   {
+    "code": "MALD",
     "name": "Explore Maldives",
     "length": "4 nights",
     "start": "Maldives",
@@ -9,6 +10,7 @@
     "description": "Explore coral reefs and underwater wildlife."
   },
   {
+    "code": "KAYAK",
     "name": "Island Kayaking",
     "length": "5 nights",
     "start": "Hawaii",
@@ -18,6 +20,7 @@
     "description": "Experience guided kayaking tours and island scenery."
   },
   {
+    "code": "SEA",
     "name": "Sea Escape",
     "length": "3 nights",
     "start": "Bahamas",
