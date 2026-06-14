@@ -5,10 +5,12 @@ const ctrlTrips = require('../controllers/trips');
 
 router
   .route('/trips')
+  .post(ctrlTrips.tripsAddTrip)
   .get(ctrlTrips.tripsList);
 
 router
   .route('/trips/:tripCode')
-  .get(ctrlTrips.tripsFindByCode);
-
+  .get(ctrlTrips.tripsFindByCode)
+  .put(ctrlTrips.tripsUpdateTrip);
+  
 module.exports = router;
