@@ -1,0 +1,14 @@
+<nav class="navbar navbar-expand navbar-light bg-light mb-3">
+  <a class="navbar-brand" routerLink="">
+    <img src="assets/images/logo.png" style="height: 40px;">
+  </a>
+
+  <div class="navbar-nav">
+    <a class="nav-link" routerLink="">Trips</a>
+  </div>
+
+  <div class="ms-auto">
+    <a class="nav-link" routerLink="login" *ngIf="!isLoggedIn()">Log In</a>
+    <a class="nav-link" href="#" (click)="onLogout()" *ngIf="isLoggedIn()">Log Out</a>
+  </div>
+</nav>

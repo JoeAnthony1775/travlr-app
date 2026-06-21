@@ -58,7 +58,7 @@ export class EditTrip implements OnInit {
       this.editForm.value
     ).subscribe({
       next: () => {
-        this.router.navigate(['']);
+        this.router.navigateByUrl('/');
       },
       error: (error: any) => {
         console.log(error);
